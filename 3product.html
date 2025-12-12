@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>about us</title>
+</head>
+<style>
+    .p {
+
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+    }
+
+    a {
+        color: aliceblue;
+        text-decoration: none;
+        padding-left: 170px;
+
+
+    }
+
+    a:hover {
+        color: gold;
+    }
+
+
+    .nav {
+        list-style: none;
+        text-align: center;
+        display: flex;
+        padding: 20px;
+        width: 100%;
+        background: linear-gradient(90deg, #141E30, #243B55);
+        top: 0;
+        left: 0;
+        right: 0;
+        position: fixed;
+        z-index: 2;
+
+    }
+
+    .drop {
+        display: none;
+    }
+    .intro-image {
+        width: 1550PX;
+        height: 850px;
+        position: absolute;
+        transform: translate(-50%, -50%);
+        top: 65%;
+        left: 50%;
+        overflow: hidden;
+    }
+
+    .wrapper {
+        display: flex;
+        animation: slide 8s infinite;
+    }
+    @keyframes slide{
+        0%{
+            transform: translateX(0);
+        }
+        25%{
+            transform: translateX(0);
+        }
+        50%{
+            transform: translateX(-100%);
+        }
+        75%{
+            transform: translateX(-100%);
+        }
+        100%{
+            transform: translateX(-100%);
+        }
+        
+    }
+
+   
+   
+    footer{
+        margin-top: 200px;
+    }
+
+
+    .foot {
+       
+        padding-top: 100px;
+        column-count: 4;
+        background: linear-gradient(90deg, #141E30, #243B55);
+        margin-top: 100px;
+        color: aliceblue;
+        padding-bottom: 50px;
+        height: 200px;
+        padding-left: 50px;
+        gap: 80px;
+        padding-right: 50px;
+
+
+    }
+
+    .about {
+        margin-top: -20px;
+        margin-left: -10px;
+    }
+
+
+    .color {
+        text-align: center;
+        background: linear-gradient(90deg, #0c111a,#161e28);
+        color: aliceblue;
+        padding: 12px;
+    }
+
+    .mphone{
+        background-color: rgb(253, 254, 255);
+        width: 200px;
+        margin-top: 400px;
+        padding: 22px;
+        border-radius: 10px;
+        margin-left: 75px;
+        box-shadow: 2px 2px 12px 2px;
+    }
+    
+    .mphone img {
+        transition: transform 0.4s ease-in-out;
+        transform-origin: center;
+    }
+
+    .mphones:hover img {
+        transform: scale(1.1);
+
+    }
+   
+    
+    .phones{
+        background-color: rgb(246, 248, 250);
+        width: 200px;
+        margin-top: 100px;
+        padding: 22px;
+        border-radius: 10px;
+        margin-left: 75px;
+        box-shadow: 2px 2px 12px 2px;
+        
+
+    }
+    .phones img {
+        transition: transform 0.4s ease-in-out;
+        transform-origin: center;
+    }
+
+    .phones:hover img {
+        transform: scale(1.1);
+
+    }
+    
+    .iphone{
+        display:flex;
+        gap: 50px;
+        
+    }
+    .btn{
+        background:linear-gradient(90deg, #141E30, #243B55);
+        color: aliceblue;
+        border-radius: 5px;
+        padding: 5px;
+        margin-left: 8px;
+        
+    }
+    .h2{
+        text-align: center;
+    }
+   
+   
+   
+</style>
+
+<body>
+    <div class="website">
+        <div class="pack">
+            <nav class="nav">
+                <li class="li"><a href="1home.html">HOME</a></li>
+                <li class="li"><a href="2aboutus.html">ABOUT US</a></li>
+                <li class="li" class="btun"><a href="3product.html" class="down">PRODUCTS</a>
+                    <div class="drop">
+                        <a href="#">PHONE</a>
+                        <br>
+                        <a href="#">LAPTOP </a>
+                        <br>
+                        <a href="#">ACCESSARIES</a>
+                        <br>
+                        <a href="#">TV&AUDIO</a>
+                        <br>
+                        <a href="#"> HOME APPLIANCES</a>
+                        <br>
+                    </div>
+                </li>
+
+                <li class="li "><a href="4contact.html">CONTACT US</a></li>
+                <li class="li"><a href="5login.html">LOGIN/SIGNUP</a></li>
+            </nav>
+        </div>
+        <div class="intro-image">
+            <div class="wrapper">
+                <img src="realmep1.webp" width="100%" height="100%">
+                <img src="lap1.webp" width="100%" height="100%">
+            </div>
+        </div>
+        <div Class="iphone">
+            <div class="mphone">
+                
+            <img src="16.jpg" height="200" width="220">
+            <h2 class="h2">IPHONE 16</h2>
+            <p class="h2">$<del>1,50,000</del>1,29,000</p>
+            <button class="btn">BUY NOW</button>
+            <button class="btn">ADD TO CART</button>
+            </div>
+            <div class="mphone">
+               
+            <img src="16pro.jpg" height="200" width="200">
+            <h2 class="h2">IPHONE 16 PRO</h2>
+            <p class="h2">$<del>1,50,000</del>1,29,000</p>
+            <button class="btn">BUY NOW</button>
+            <button class="btn">ADD TO CART</button>
+            </div>
+            <div class="mphone">
+                
+            <img src="16e.jpg" height="200" width="200">
+            <h2 class="h2">IPHONE 16E</h2>
+            <p class="h2">$<del>40,000</del>59,000</p>
+            <button class="btn">BUY NOW</button>
+            <button class="btn">ADD TO CART</button>
+            </div>
+            <div class="mphone">
+            <img src="15.jpg" height="200" width="200">
+            <h2 class="h2">IPHONE 15</h2>
+            <p class="h2">$<del>40,000</del>59,000</p>
+            <button class="btn">BUY NOW</button>
+            <button class="btn">ADD TO CART</button>
+            </div> 
+        </div>
+    </div>
+    <div Class="iphone">
+        <div class="phones">
+        <img src="s25+ 111999.webp" height="220" width="220">
+        <h2 class="h2">SAMSUNG S25+</h2>
+
+        <p class="h2">$<del>40,000</del>59,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div> 
+        
+        <div class="phones">
+           
+        <img src="s25ultra 14199.avif" height="200" width="200">
+        <h2 class="h2">SAMSUNG 25 ULTRA</h2>
+        <p class="h2">$<del>1,50,000</del>1,29,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+            
+        <img src="s24 FE.avif" height="200" width="200">
+        <h2 class="h2">SAMSUNG S24 FE</h2>
+        <p class="h2">$<del>1,50,000</del>1,29,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+          
+        <img src="s24+.webp" height="220" width="220">
+        <h2 class="h2">SAMSUNG S24+</h2>
+        <p class="h2">$<del>40,000</del>59,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+       
+    </div>
+
+    <div Class="iphone">
+        <div class="phones">
+            
+        <img src="PIXEL 9 PRO.png" height="220" width="220">
+        <h2 class="h2">PIXEL 9 PRO</h2>
+        <p class="h2">$<del>40,000</del>59,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div> 
+        
+        <div class="phones">
+         
+        <img src="PIXEL 8 PRO.png" height="200" width="200">
+        <h2 class="h2">PIXEL 8 PRO PRO</h2>
+        <p class="h2">$<del>1,50,000</del>1,29,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+            
+        <img src="PIXEL 8A.png" height="220" width="220">
+        <h2 class="h2">PIXEL 8A</h2>
+        <p class="h2">$<del>1,50,000</del>1,29,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+            
+        <img src="9A.png" height="220" width="220">
+        <h2 class="h2">PIXEL 9A</h2>
+        <p class="h2">$<del>40,000</del>59,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+       
+    </div>
+    
+    </div>
+    <div Class="iphone">
+        <div class="phones">
+           
+        <img src="HP 15.webp" height="200" width="200">
+        <h2 class="h2">HP 15</h2>
+        <p class="h2">$<del>40,000</del>59,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div> 
+        
+        <div class="phones">
+            
+        <img src="HP15S.webp" height="200" width="200">
+        <h2 class="h2">HP 15S</h2>
+        <p class="h2">$<del>1,50,000</del>1,29,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+        <img src="HP 255.webp" height="200" width="200">
+        
+        <h2 class="h2">HP 255</h2>
+        <p class="h2">$<del>1,50,000</del>1,29,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+        <img src="HP ELITEBOOK 840GA.webp" height="200" width="200">
+        <h2 class="h2">HP ELITE BOOK 840GA</h2>
+        <p class="h2">$<del>40,000</del>59,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+       
+    </div>
+    
+    <div Class="iphone">
+        <div class="phones">
+            
+        <img src="DELL INSPIRON 14.webp" height="200" width="200">
+        <h2 class="h2">DELL INSPIRON 14</h2>
+        <p class="h2">$<del>40,000</del>59,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div> 
+        
+        <div class="phones">
+        <img src="DELL INSPIRON 15.webp" height="200" width="200">
+        <h2 class="h2">DELL INSPIRON 15</h2>
+        <p class="h2">$<del>1,50,000</del>1,29,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+            
+        <img src="DELL VOSTRO 16.webp" height="200" width="200">
+        <h2 class="h2">DELL VOSTRO 16</h2>
+        <p class="h2">$<del>1,50,000</del>1,29,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+            
+        <img src="DELL INSPIRON 3530.webp" height="200" width="200">
+        <h2 class="h2">DELL INSPIRON 3530</h2>
+        <p class="h2">$<del>40,000</del>59,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+       
+    </div>
+
+    
+    <div Class="iphone">
+        <div class="phones">
+          
+        <img src="SAMSUNG 3 BUDS.webp" height="200" width="200">
+        <h2 class="h2">SAMSUNG BUDS 3</h2>
+        <p class="h2">$<del>1000</del>500</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div> 
+        
+        <div class="phones">
+          
+        <img src="SAMSUNG 3 PRO BUDS.webp" height="200" width="200">
+        <h2 class="h2">SAMSUNG BUDS 3 PRO</h2>
+        <p class="h2">$<del>1,000</del>900</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+          
+        <img src="APPLE 2PRO.webp" height="200" width="200">
+        <h2 class="h2">APPLE 2 PRO</h2>
+        <p class="h2">$<del>1,000</del>2,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+
+        <div class="phones">
+         
+        <img src="REALME T110.webp" height="200" width="200">
+        <h2 class="h2">REALME T110</h2>
+        <p class="h2">$<del>7,000</del>5,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+   </div>
+   
+   <div Class="iphone">
+    <div class="phones">
+
+    <img src="BUDS N1.webp" height="200" width="200">
+    <h2 class="h2">REALME N1 BUDS</h2>
+    <p class="h2">$<del>5,000</del>4,000</p>
+    <button class="btn">BUY NOW</button>
+    <button class="btn">ADD TO CART</button>
+    </div> 
+    
+    <div class="phones">
+        
+    <img src="BOAT 131.webp" height="200" width="200">
+    <h2 class="h2">BOAT 131 BUDS</h2>
+    <p class="h2">$<del>5,000</del>2,000</p>
+    <button class="btn">BUY NOW</button>
+    <button class="btn">ADD TO CART</button>
+    </div>
+
+    <div class="phones">
+       
+    <img src="BOST 71W.webp" height="200" width="200">
+    <h2 class="h2">BOAT 71 W</h2>
+    <p class="h2">$<del>1,000</del>900</p>
+    <button class="btn">BUY NOW</button>
+    <button class="btn">ADD TO CART</button>
+    </div>
+
+    <div class="phones">
+        
+    <img src="APPLE 4 PRO BUDS.webp" height="200" width="200">
+    <h2 class="h2">APPLE BUDS 4 PRO</h2>
+    <p class="h2">$<del>4,000</del>2,000</p>
+    <button class="btn">BUY NOW</button>
+    <button class="btn">ADD TO CART</button>
+    </div>
+    </div>
+
+    <div Class="iphone">
+        <div class="phones">
+           
+        <img src="SONY BRAVIA 139.webp" height="200" width="200">
+        <h2 class="h2">SONY BRAVIA 139</h2>
+        <p class="h2">$<del>5,000</del>4,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div> 
+        
+        <div class="phones">
+          
+        <img src="HAIER.webp" height="200" width="200">
+        <h2 class="h2">HAIER</h2>
+        <p class="h2">$<del>5,000</del>2,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+    
+        <div class="phones">
+            
+        <img src="SONY BRAVIA 2.webp" height="200" width="200">
+        <h2 class="h2">SONY BRAVIA 2</h2>
+        <p class="h2">$<del>1,000</del>900</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+    
+        <div class="phones">
+            
+        <img src="XIAOMI X SERIES.webp" height="200" width="200">
+        <h2 class="h2">XIAMOI X SERIES</h2>
+        <p class="h2">$<del>4,000</del>2,000</p>
+        <button class="btn">BUY NOW</button>
+        <button class="btn">ADD TO CART</button>
+        </div>
+        </div>
+
+        <div Class="iphone">
+            <div class="phones">
+              
+            <img src="FASTTRASK XR1.webp" height="200" width="200">
+            <h2 class="h2">FASTTRACK XR1</h2>
+            <p class="h2">$<del>5,000</del>4,000</p>
+            <button class="btn">BUY NOW</button>
+            <button class="btn">ADD TO CART</button>
+            </div> 
+            
+            <div class="phones">
+                
+            <img src="BOAT WAVE FURY.webp" height="200" width="200">
+            <h2 class="h2">BOAT WAVE FURY</h2>
+            <p class="h2">$<del>5,000</del>2,000</p>
+            <button class="btn">BUY NOW</button>
+            <button class="btn">ADD TO CART</button>
+            </div>
+        
+            <div class="phones">
+               
+            <img src="A SERIES 10.webp" height="200" width="200">
+            <h2 class="h2">APPLE SERIES 10</h2>
+            <p class="h2">$<del>1,000</del>900</p>
+            <button class="btn">BUY NOW</button>
+            <button class="btn">ADD TO CART</button>
+            </div>
+        
+            <div class="phones">
+               
+            <img src="S GFIT3.webp" height="200" width="200">
+            <h2 class="h2">SAMSUNG GALAXY FIT 3</h2>
+            <p class="h2">$<del>4,000</del>2,000</p>
+            <button class="btn">BUY NOW</button>
+            <button class="btn">ADD TO CART</button>
+            </div>
+            </div>
+
+    </section>
+    <footer>
+        <div class="foot">
+            <div class="about">
+                <h2 class="pot">About Us
+                    <hr>
+                    </hr>
+                </h2>
+                <p>MJ Mobile Showroom offers a wide range of smartphones, accessories, and gadgets to meet all your
+                    tech
+                    needs. Known for high-quality products and excellent customer service, it’s your one-stop
+                    destination for the latest in mobile technology.
+                    <img src="facebook-brands.svg" width="20" height="20" style="background-color: rgb(253, 254, 255);">
+                    <img src="instagram-brands.svg" width="20" height="20"
+                        style="background-color: rgb(253, 254, 255);">
+                    <img src="twitter-brands.svg" width="20" height="20" style="background-color: rgb(253, 254, 255);">
+                </p>
+            </div>
+            <div>
+                <div class="quick">
+                    <h2 class="pot">Quick Links
+                        <hr>
+                        
+                    </h2>
+                    <p>
+                    <ul class="abt">
+                        <li>About</li>
+                        <li>Products</li>
+                        <li>Contact Us
+                        </li>
+                        <li>Book Now</li>
+                    </ul>
+                    </p>
+                </div>
+            </div>
+            <div>
+                <h2> PRODUCTS
+                    <hr>
+                    
+                </h2>
+                <ul>
+                    <li>MOBILE PHONES</li>
+                    <li>LAPTOPS& TAB</li>
+                    <li>TV</li>
+                    <li>MOBILE CHARGER& POWER BANK</li>
+                    <li>AIRPODS</li>
+                </ul>
+
+            </div>
+            <div>
+                <h2>CONTACT US
+                    <hr>
+                </h2>
+                <p><img src="phone-solid.svg" height="10" width="10">+91 8479038749</p>
+                <p><img src="envelope-solid.svg" height="10" width="10">mj@gmail.com</p>
+                <p><img src="twitter-brands.svg" style="background-color: aliceblue;" height="10"
+                        width="10">mjgagets_07_</p>
+            </div>
+        </div>
+
+        <div class="color">
+            © 2025 MJ GAGETS. All rights reserved.
+
+        </div>
+
+
+    </footer>
+
+</body>
+
+</html>

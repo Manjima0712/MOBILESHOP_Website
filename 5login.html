@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>login page</title>
+    </head>
+    <style>
+        .background{
+        background-color: rgb(6, 6, 22);
+            display: flex;
+            height: 650px;
+            width:1080px;
+            border-radius: 70px;
+            margin-top: -120px;
+            color: aliceblue;
+        }
+        .form{
+            padding-top: 100px;
+           margin-left: 100px;
+          
+        }
+        form{
+            margin-top: -20px;
+        }
+       .sign:hover{
+            border-top: 2px;
+            border-left: 2px;
+            border-right: 2px;
+        }
+        input[type=text]{
+            border-top: 2px;
+            border-left: 2px;
+            border-right: 2px;
+            background-color: rgb(242, 239, 247);
+            color: rgb(8, 8, 8);
+        }
+        input[type=password]{
+            border-top: 2px;
+            border-left: 2px;
+            border-right: 2px;
+            background-color: rgb(242, 239, 247);
+            color: rgb(5, 5, 5);
+        }
+        button{
+            width: 80px;
+            border-radius: 8px 8px 8px 8px;
+            padding: 4px 8px;
+            background-color: #1b192a;
+            color: rgb(244, 240, 255);
+        }
+        
+        button{
+            width:100px;
+           
+        }
+        .btn:hover 
+        {
+            background-color:rgb(12, 12, 177);
+        }
+        .btn:active{
+              background-color: rgb(57, 15, 225);
+        }
+       .p{
+             display:inline-block;
+             margin-top:0px;
+        }
+        .im{
+            padding: 200px;
+        }
+       
+    .p {
+
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+    }
+
+    a {
+        color: aliceblue;
+        text-decoration: none;
+        padding-left: 170px;
+
+
+    }
+
+    a:hover {
+        color: gold;
+    }
+
+
+    .nav {
+        list-style: none;
+        text-align: center;
+        display: flex;
+        padding: 20px;
+        width: 100%;
+        background: linear-gradient(90deg, #141E30, #243B55);
+        top: 0;
+        left: 0;
+        right: 0;
+        position: fixed;
+        z-index: 2;
+
+    }
+
+    .drop {
+        display: none;
+    }
+
+
+    .foot {
+        padding-top: 100px;
+        column-count: 4;
+        background: linear-gradient(90deg, #141E30, #243B55);
+        margin-top: 100px;
+        color: aliceblue;
+        padding-bottom: 50px;
+        height: 200px;
+        padding-left: 50px;
+        gap: 80px;
+        padding-right: 50px;
+
+
+    }
+
+    .about {
+        margin-top: -20px;
+        margin-left: -10px;
+    }
+
+
+    .color {
+        text-align: center;
+        background: linear-gradient(90deg, #0c111a, #161e28);
+        color: aliceblue;
+        padding: 12px;
+    }
+</style>
+
+<body>
+    <div class="website">
+        <div class="pack">
+            <nav class="nav">
+                <li class="li"><a href="1home.html">HOME</a></li>
+                <li class="li"><a href="2aboutus.html">ABOUT US</a></li>
+                <li class="li" class="btun"><a href="3product.html" class="down">PRODUCTS</a>
+                    <div class="drop">
+                        <a href="#">PHONE</a>
+                        <br>
+                        <a href="#">LAPTOP </a>
+                        <br>
+                        <a href="#">ACCESSARIES</a>
+                        <br>
+                        <a href="#">TV&AUDIO</a>
+                        <br>
+                        <a href="#"> HOME APPLIANCES</a>
+                        <br>
+                    </div>
+                </li>
+
+                <li class="li "><a href="4contact.html">CONTACT US</a></li>
+                <li class="li"><a href="5login.html">LOGIN/SIGNUP</a></li>
+            </nav>
+        </div>
+
+        <div class="im">
+        <div class="background">
+            <div class="form">
+                <h2 style="color:rgb(86, 84, 84)">MJ GAGETS</h2>
+            <h1 >WELCOME BACK</h1>
+        <h5 style="color:rgb(86, 84, 84)" class="p">Not registered yet?</h5><h5 class="p">Sign up</h5>
+        <form>
+            <label for="sign-in-name" class="sign"><h4>User name</h4></label>
+            <input type="text" id="sign-in-name" autocomplete="on" autofocus="on" >
+             <label for="sign-in-password"><h4>Password</h4></label> 
+             <input type="password" id="sign-in-password" autocomplete="on" autofocus="on" >
+             <br>
+             <br>
+             <button><a href="1home.html" style="padding-left: 0;">sign in</a></button>
+             <button><a href="1home.html" style="padding-left: 0;">sign up</a></button>
+            
+
+
+            
+             <h5 style="color:rgb(86, 84, 84)" >Forgotten your password or login details? Get help signing in</h5>
+        </form>
+            </div>
+        
+        <div class="img">
+            <img src="signup.jpg" height="450px" width="450px" style="margin-left: 50px; margin-top: 100px; border-radius: 70px;" >
+        </div>
+        </div>
+        </div>
+    </body>
+</html>   

@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobile agenices</title>
+</head>
+<style>
+    .p {
+
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+    }
+
+    a {
+        color: aliceblue;
+        text-decoration: none;
+        padding-left: 170px;
+
+
+    }
+
+    .nav {
+        list-style: none;
+        text-align: center;
+        display: flex;
+        padding: 20px;
+        width: 100%;
+        background: linear-gradient(90deg, #141E30, #243B55);
+        top: 0;
+        left: 0;
+        right: 0;
+        position: fixed;
+        z-index: 2;
+
+    }
+
+    .drop {
+        display: none;
+    }
+
+    .word {
+        text-align: center;
+        max-width: 800px;
+        align-items: center;
+        margin-left: 350px;
+        color: black;
+    }
+
+    .red {
+        display: flex;
+        gap: 5px;
+
+    }
+
+    .colour {
+        color: black;
+    }
+
+    .simply {
+        background-color: rgb(240, 240, 247);
+        height: 520px;
+        width: 350px;
+        border-radius: 20px;
+        color: black;
+        text-align: center;
+        box-shadow: 2px 2px 12px 2px black;
+    }
+
+    .sim {
+        display: flex;
+        gap: 80px;
+        padding-top: 50px;
+        padding-left: 150px;
+
+    }
+
+    .phone {
+        display: flex;
+        gap: 10px;
+        margin-top: 5px;
+
+    }
+
+    .iphone {
+        display: flex;
+        gap: 100PX;
+        padding-left: 120px;
+
+    }
+
+    input[type=submit] {
+        padding: 8px 12px;
+        border-radius: 8px;
+        background: linear-gradient(90deg, #141E30, #243B55);
+
+        color: aliceblue;
+    }
+
+    input[type=submit]:hover {
+        background: linear-gradient(90deg, #141E30, #38F9D7);
+        color: black;
+    }
+
+    .power {
+        border-radius: 100pc;
+        box-shadow: 2px 2px 12px 0px;
+    }
+
+    .powe {
+        width: 200px;
+        height: 200px;
+        border-radius: 100pc;
+        box-shadow: 2px 2px 12px 0px;
+    }
+
+    .pow {
+        width: 400px;
+        height: 200px;
+        border-radius: 100pc;
+    }
+
+    .app {
+        display: flex;
+        margin-top: 100px;
+        gap: 50px;
+        margin-left: 20px;
+    }
+
+    h3 {
+        text-align: center;
+    }
+
+    .type img {
+        transition: transform 0.4s ease-in-out;
+        transform-origin: center;
+    }
+
+    .type:hover img {
+        transform: scale(1.1);
+
+    }
+
+    .iphones img {
+        transition: transform 0.4s ease-in-out;
+        transform-origin: center;
+    }
+
+    .iphones:hover img {
+        transform: scale(1.1);
+
+    }
+
+    .h2 {
+        margin-top: 100px;
+        text-align: center;
+    }
+
+    .phones {
+        width: 350px;
+        height: 250px;
+        overflow: hidden;
+        position: relative;
+        border: 2px solid #ddd;
+        border-radius: 20px 20px 0px 0px;
+    }
+
+    .phones img {
+        width: 100%;
+        height: 100%;
+        transition: transform 0.4s ease-in-out;
+        transform-origin: center;
+        border-radius: 20px 20px 0px 0px;
+    }
+
+    .phones:hover img {
+        transform: scale(1.1);
+    }
+
+    .laptop {
+        background-color: rgb(240, 240, 244);
+        height: 520px;
+        width: 350px;
+        border-radius: 20px;
+        color: black;
+        text-align: center;
+        box-shadow: 2px 2px 12px 2px black;
+        margin-top: 30px;
+    }
+
+    .h2 {
+        margin-top: 100px;
+        text-align: center;
+    }
+
+    .laptab {
+        display: flex;
+        gap: 80px;
+        padding-left: 130px;
+        padding-top: 50px;
+    }
+
+    .lap {
+        width: 350px;
+        /* Adjust as needed */
+        height: 250px;
+        /* Adjust as needed */
+        overflow: hidden;
+        position: relative;
+        border-radius: 20px 20px 0px 0px;
+    }
+
+    .lap img {
+        width: 100%;
+        height: 100%;
+        transition: transform 0.4s ease-in-out;
+        transform-origin: center;
+        border-radius: 20px 20px 0px 0px;
+    }
+
+    .lap:hover img {
+        transform: scale(1.1);
+        /* Adjust zoom level */
+    }
+
+    .tele {
+        background-color: rgb(242, 242, 246);
+        height: 520px;
+        width: 350px;
+        border-radius: 20px;
+        color: black;
+        text-align: center;
+        box-shadow: 2px 2px 12px 2px black;
+        margin-top: 30px;
+    }
+
+    .television {
+        display: flex;
+        gap: 80px;
+        padding-left: 130px;
+        padding-top: 20px;
+    }
+
+    .tv {
+        width: 350px;
+        /* Adjust as needed */
+        height: 250px;
+        /* Adjust as needed */
+        overflow: hidden;
+        position: relative;
+        border-radius: 20px 20px 0px 0px;
+    }
+
+    .tv img {
+        width: 100%;
+        height: 100%;
+        transition: transform 0.4s ease-in-out;
+        transform-origin: center;
+        border-radius: 20px 20px 0px 0px;
+    }
+
+    .tv:hover img {
+        transform: scale(1.1);
+        /* Adjust zoom level */
+    }
+
+    .foot {
+        padding-top: 100px;
+        column-count: 4;
+        background: linear-gradient(90deg, #141E30, #243B55);
+        margin-top: 100px;
+        color: aliceblue;
+        padding-bottom: 50px;
+        height: 250px;
+        padding-left: 50px;
+        padding-right: 50px;
+        gap: 70px;
+
+    }
+
+    .about {
+        margin-top: -20px;
+    }
+
+
+    .color {
+        text-align: center;
+        background: linear-gradient(90deg, #0c111a, #161e28);
+        color: aliceblue;
+        padding: 12px;
+        width: 1473px;
+    }
+
+    .intro-image {
+        width: 1550PX;
+        height: 650px;
+        position: absolute;
+        transform: translate(-50%, -50%);
+        top: 50%;
+        left: 50%;
+        overflow: hidden;
+    }
+
+    .wrapper {
+        display: flex;
+        animation: slide 8s infinite;
+    }
+
+
+    @keyframes slide {
+        0% {
+            transform: translateX(0);
+        }
+
+        33% {
+            transform: translateX(0);
+        }
+
+        38% {
+            transform: translateX(-100%);
+        }
+
+        50% {
+            transform: translateX(-100%);
+        }
+
+        70% {
+            transform: translateX(-200%);
+        }
+
+        80% {
+            transform: translateX(-300%);
+        }
+
+        100% {
+            transform: translateX(-300%);
+        }
+    }
+
+    .mobile {
+        margin-top: 550px;
+    }
+</style>
+
+<body>
+    <div class="website">
+        <div class="pack">
+            <nav class="nav">
+                <li class="li"><a href="1home.html">HOME</a></li>
+                <li class="li"><a href="2aboutus.html">ABOUT US</a></li>
+                <li class="li" class="btun"><a href="3product.html" class="down">PRODUCTS</a>
+                    <div class="drop">
+                        <a href="#">PHONE</a>
+                        <br>
+                        <a href="#">LAPTOP </a>
+                        <br>
+                        <a href="#">ACCESSARIES</a>
+                        <br>
+                        <a href="#">TV&AUDIO</a>
+                        <br>
+                        <a href="#"> HOME APPLIANCES</a>
+                        <br>
+                    </div>
+                </li>
+
+                <li class="li "><a href="4contact.html">CONTACT US</a></li>
+                <li class="li"><a href="5login.html">LOGIN/SIGNUP</a></li>
+            </nav>
+            <div class="intro-image">
+                <div class="wrapper">
+                    <img src="D_main-banner_hat0zq.webp" width="100%" height="100%">
+                    <img src="PCP_Mobiles_RedmiNote_2Jan2025_xtumdn.webp" width="100%" height="100%">
+                    <img src="PCP_Mobiles_Google_6Feb2025_ht2uwi.webp" width="100%" height="100%">
+                    <img src="vivo8a.webp" width="100%" height="100%">
+                </div>
+            </div>
+        </div>
+        <div class="mobile">
+            <div class="h2">
+                <H2> MOBILE& ACCESSORIES</H2>
+            </div>
+            <div class="app">
+
+                <div class="type">
+                    <img src="I.jpg" class="powe">
+                    <h3>MOBILE PHONES</h3>
+                </div>
+
+                <div class="type">
+                    <img src="LAP.jpg" class="powe">
+                    <h3>LAB & TABLETS</h3>
+                </div>
+                <div class="type">
+                    <img src="tv.jpg" class="powe">
+                    <h3>TV & AUDIO</h3>
+                </div>
+                <div class="type">
+                    <img src="pow.jpg" class="powe">
+                    <h3>CHARGER & POWERBANK</h3>
+                </div>
+                <div class="type">
+                    <img src="HEAD.jpg" class="powe">
+                    <h3>EAR PODS & HEAD PHONES</h3>
+                </div>
+                <div class="type">
+                    <img src="sma.jpg" class="powe">
+                    <h3>SMART WATCHES</h3>
+                </div>
+            </div>
+
+        </div class="mobile">
+        <div class="h2">
+            <H2> TOP RATING BRANDS</H2>
+        </div>
+        <div class="app">
+
+            <div class="type">
+                <img src="IPHONELOGO.png" class="powe">
+                <h3> APPLE</h3>
+            </div>
+            <div class="type">
+                <img src="SAMSUNGLOGO.png" class="powe">
+                <h3>SAMSUNG</h3>
+            </div>
+            <div class="type">
+                <img src="SONYLOGO.png" class="powe">
+                <h3>SONY</h3>
+            </div>
+            <div class="type">
+                <img src="GOOGLELOGO.png" class="powe">
+                <h3>GOOGLE PIXELS</h3>
+            </div>
+            <div class="type">
+                <img src="REALME LOGO.png" class="powe">
+                <h3>REALME</h3>
+            </div>
+            <div class="type">
+                <img src="READMILOGO.png" class="powe">
+                <h3>REDMI </h3>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div>
+        <h2 style="color: black; text-align: center;margin-top: 100px;">CHOOSE YOUR TYPE</h2>
+    </div>
+    <div class="iphone">
+        <div class="iphones">
+            <img src="ip.webp" width="350" height="200" style="border-radius: 20px;">
+        </div>
+
+        <div class="iphones">
+            <img src="an.webp" width="350" height="200" style="border-radius: 20px;">
+        </div>
+
+        <div class="iphones">
+            <img src="fea.webp" width="350" height="200" style="border-radius: 20px;">
+        </div>
+    </div>
+    <div class="colour">
+        <h2 style="text-align: center;margin-top: 100px;">MOST POPULAR SMARTPHONES</h2>
+    </div>
+    <div class="sim">
+        <div class="simply">
+            <div class="phones">
+                <img src="apple.webp" width="350" height="250" class="savor" style="border-radius: 20px 20px 0px 0px;">
+            </div>
+            <h3> IPHONE PHONES</h3>
+            <p>Apple's iPhone lineup includes premium devices like the iPhone 16 Pro and iPhone 16 Pro Max, offering
+                advanced features, sleek designs, and powerful performance.All iPhones feature Apple's signature iOS
+                ecosystem, ensuring seamless integration with other Apple products</p>
+            <input type="submit" value="VIEW PHONES">
+        </div>
+        <div class="simply">
+            <div class="phones">
+                <img src="samsung.webp" width="350" height="250" class="savor"
+                    style="border-radius: 20px 20px 0px 0px;">
+            </div>
+            <h3>SAMSUNG PHONES</h3>
+            <p>Samsung offers a wide range of smartphones, from the flagship Galaxy S Series with premium features
+                to the innovative Galaxy Z Series of foldable phones. The Galaxy A Series provides great value for
+                mid-range users, while the Galaxy M and F Series focus on affordability and long battery life.</p>
+            <input type="submit" value="VIEW PHONES">
+        </div>
+        <div class="simply">
+            <div class="phones">
+                <img src="vivo.webp" width="350" height="250" class="savor" style="border-radius: 20px 20px 0px 0px;">
+            </div>
+            <h3>VIVO PHONES</h3>
+            <p>Vivo offers a diverse range of smartphones designed to cater to various needs and budgets. Their X
+                Series features premium devices with advanced technology and sleek designs. For mid-range and
+                budget-conscious users, the Y Series provides reliable performance and modern features at
+                competitive prices.</p>
+            <input type="submit" value="VIEW PHONES">
+        </div>
+    </div>
+    <div class="sim">
+        <div class="simply">
+            <div class="phones">
+                <img src="oppo.webp" width="350" height="250" class="savor" style="border-radius: 20px 20px 0px 0px;">
+            </div>
+            <h3>OPPO PHONES</h3>
+            <p>OPPO offers a variety of smartphones, including the Find X Series for premium features and sleek
+                designs, the Reno Series for stylish phones with excellent cameras, and the F Series for mid-range
+                options with great value.OPPO also features the A Series, offering budget-friendly smartphones with
+                solid performance and stylish designs.
+            </p>
+            <input type="submit" value="VIEW PHONES">
+        </div>
+        <div class="simply">
+            <div class="phones">
+                <img src="realme.webp" width="350" height="250" class="savor" style="border-radius: 20px 20px 0px 0px;">
+            </div>
+            <h3>REALME PHONES</h3>
+            <p>Realme offers smartphones like the P3 Ultra and P3, featuring powerful processors, 6,000mAh
+                batteries, and advanced cameras. Their devices are designed for gaming, durability, and fast
+                charging. Realme also provides budget-friendly options with stylish designs and reliable performance
+            </p>
+            <input type="submit" value="VIEW PHONES">
+        </div>
+        <div class="simply">
+            <div class="phones">
+                <img src="redmi1.webp" width="350" height="250" class="savor" style="border-radius: 20px 20px 0px 0px;">
+            </div>
+            <h3>REDMI PHONES</h3>
+            <p>Redmi offers smartphones with impressive features at competitive prices. Models like the Redmi 12 5G
+                and Redmi 13 5G come with powerful processors, high-resolution cameras, and long-lasting batteries.
+                They focus on delivering value, style, and reliable performance for budget-conscious users.
+            </p>
+            <input type="submit" value="VIEW PHONES">
+        </div>
+    </div>
+    <div CLASS="TAB">
+        <H2 class="h2">MOST POPULAR LAPTOPS</H2>
+        <div class="laptab">
+            <div class="laptop">
+                <div class="lap">
+                    <img src="ALAP.jpg" width="350" height="250" style="border-radius: 20px 20px 0px 0px;">
+                </div>
+                <h2>IMAC LAPTOP
+                </h2>
+                <P>The iMac is Apple's all-in-one desktop computer, known for its sleek design and powerful
+                    performance. It features a stunning 24-inch 4.5K Retina display, the Apple M1 chip for
+                    efficient multitasking, and advanced features like a 1080p FaceTime HD camera and spatial
+                    audio</P>
+                <input type="submit" value="VIEW LAPTOPS">
+            </div>
+
+            <div class="laptop">
+                <div class="lap">
+                    <img src="DELL15.webp" width="350" height="250" style="border-radius: 20px 20px 0px 0px;">
+                </div>
+                <h2>DELL LAPTOP
+                </h2>
+                <P>Dell laptops are known for their reliability, offering a wide range of models for work,
+                    gaming, and everyday use. They feature powerful processors, high-resolution displays, and
+                    sleek designs. Popular series include Inspiron for general use, XPS for premium performance,
+                    and Alienware for gaming.</P>
+                <input type="submit" value="VIEW LAPTOPS">
+            </div>
+            <div class="laptop">
+                <div class="lap">
+                    <img src="HPLAP.avif" width="350" height="250" style="border-radius: 20px 20px 0px 0px;">
+                </div>
+                <h2>HP LAPTOP
+                </h2>
+                <P>HP laptops are versatile and cater to a wide range of users, from students to professionals.
+                    Known for their durability and performance, popular series include Pavilion for everyday
+                    use, Spectre for premium designs, and Omen for gaming. They feature powerful processors,
+                    vibrant displays, and innovative features like 2-in-1 functionality.</P>
+                <input type="submit" value="VIEW LAPTOPS">
+            </div>
+        </div>
+    </div>
+    </div>
+    <div>
+        <h2 class="h2"> TOP RATING TV</h2>
+        <div class="television">
+            <div class="tele">
+                <div class="tv">
+                    <img src="SONYTV.webp" width="350" height="250"
+                        style="border-radius:20px 20px 0px 0px ; background-color: #ddd;">
+                </div>
+                <h2>SONY TV</h2>
+                <P>Sony TVs, especially the BRAVIA series, are renowned for their stunning picture quality,
+                    immersive sound, and advanced features. They offer 4K HDR displays, OLED options, and
+                    technologies like the XR Processor for lifelike visuals. Designed for entertainment, gaming,
+                    and smart functionality.</P>
+                <input type="submit" value="VIEW TV">
+            </div>
+            <div class="tele">
+                <div class="tv">
+                    <img src="TV XIAOMI X43.webp" width="350" height="250"
+                        style="border-radius:20px 20px 0px 0px ;background-color: rgb(247, 249, 250);">
+                </div>
+                <h2>XIAOMI TV</h2>
+                <P>Xiaomi TVs are known for their affordability and advanced features, offering excellent value
+                    for money. Popular models include the Mi TV 4K series, which features Ultra HD resolution,
+                    Dolby Vision, and powered by Android TV. These TVs are designed to deliver a seamless
+                    entertainment experience with vibrant visuals and access to popular streaming apps.</P>
+                <input type="submit" value="VIEW TV">
+            </div>
+            <div class="tele">
+                <div class="tv">
+                    <img src="HIER.avif" width="350" height="250" style="border-radius:20px 20px 0px 0px ;">
+                </div>
+                <h2>HAIER TV</h2>
+                <P>Haier TVs are known for their affordability and innovative features, offering options like
+                    QLED and 4K HDR displays. They include smart functionalities such as Google Assistant, Dolby
+                    Vision, and built-in Chromecast for seamless streaming.</P>
+                <input type="submit" value="VIEW TV">
+            </div>
+        </div>
+
+    </div>
+    </div>
+    </div>
+    <div>
+        <h2 CLASS="h2">TOP RATING BUDS</h2>
+        <div class="television">
+            <div class="tele">
+                <div class="tv">
+                    <img src="IBUDS.webp" width="350" height="250" style="border-radius:20px 20px 0px 0px ;">
+                </div>
+                <h2>APPLE BUDS</h2>
+                <p>Apple AirPods are wireless earbuds offering seamless pairing with Apple devices. They come in
+                    various models like the AirPods 4, AirPods Pro 2, and AirPods Max, featuring Active Noise
+                    Cancellation, Spatial Audio, and advanced charging options. Prices range from ₹12,900 to
+                    ₹59,900, depending on the model.</p>
+                <input type="submit" value="VIEW AIRBUDS">
+            </div>
+
+            <div class="tele">
+                <div class="tv">
+                    <img src="boat buds.webp" width="350" height="250" style="border-radius:20px 20px 0px 0px ;">
+                </div>
+                <h2>BOAT BUDS</h2>
+                <p>Apple AirPods are wireless earbuds offering seamless pairing with Apple devices. They come in
+                    various models like the AirPods 4, AirPods Pro 2, and AirPods Max, featuring Active Noise
+                    Cancellation, Spatial Audio, and advanced charging options. Prices range from ₹12,900 to
+                    ₹59,900, depending on the model.</p>
+                <input type="submit" value="VIEW AIRBUDS">
+            </div>
+            <div class="tele">
+                <div class="tv">
+                    <img src="GALAXY BUDS.avif" width="350" height="250" style="border-radius:20px 20px 0px 0px ;">
+                </div>
+                <h2>SAMSUNG BUDS</h2>
+                <p>Apple AirPods are wireless earbuds offering seamless pairing with Apple devices. They come in
+                    various models like the AirPods 4, AirPods Pro 2, and AirPods Max, featuring Active Noise
+                    Cancellation, Spatial Audio, and advanced charging options. Prices range from ₹12,900 to
+                    ₹59,900, depending on the model.</p>
+                <input type="submit" value="VIEW AIRBUDS">
+            </div>
+        </div>
+    </div>
+    </div>
+    <div>
+        <h2 CLASS="h2">MOST POPULAR WATCHES</h2>
+        <div class="television">
+
+            <div class="tele">
+                <div class="tv">
+                    <img src="samwatch.avif" width="350" height="250" style="border-radius:20px 20px 0px 0px ;">
+                </div>
+                <h2>SAMSUNG WATCHES</h2>
+                <p>Apple AirPods are wireless earbuds offering seamless pairing with Apple devices. They come in
+                    various models like the AirPods 4, AirPods Pro 2, and AirPods Max, featuring Active Noise
+                    Cancellation, Spatial Audio, and advanced charging options. Prices range from ₹12,900 to
+                    ₹59,900, depending on the model.</p>
+                <input type="submit" value="VIEW WATCHES">
+            </div>
+            <div class="tele">
+                <div class="tv">
+                    <img src="boatwatch.webp" width="350" height="250" style="border-radius:20px 20px 0px 0px ;">
+                </div>
+                <h2>BOAT WATCHES</h2>
+                <p>Apple AirPods are wireless earbuds offering seamless pairing with Apple devices. They come in
+                    various models like the AirPods 4, AirPods Pro 2, and AirPods Max, featuring Active Noise
+                    Cancellation, Spatial Audio, and advanced charging options. Prices range from ₹12,900 to
+                    ₹59,900, depending on the model.</p>
+                <input type="submit" value="VIEW WATCHES">
+            </div>
+            <div class="tele">
+                <div class="tv">
+                    <img src="redwatch.webp" width="350" height="250" style="border-radius:20px 20px 0px 0px ;">
+                </div>
+                <h2>REDMI WATCH</h2>
+                <p>Apple AirPods are wireless earbuds offering seamless pairing with Apple devices. They come in
+                    various models like the AirPods 4, AirPods Pro 2, and AirPods Max, featuring Active Noise
+                    Cancellation, Spatial Audio, and advanced charging options. Prices range from ₹12,900 to
+                    ₹59,900, depending on the model.</p>
+                <input type="submit" value="VIEW WATCHES">
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="foot">
+            <div class="about">
+                <h2 class="pot">About Us
+                    
+                </h2>
+                <p>MJ Mobile Showroom offers a wide range of smartphones, accessories, and gadgets to meet all your tech
+                    needs. Known for high-quality products and excellent customer service, it’s your one-stop
+                    destination for the latest in mobile technology.
+                    <img src="facebook-brands.svg" width="20" height="20" style="background-color: rgb(253, 254, 255);">
+                    <img src="instagram-brands.svg" width="20" height="20"
+                        style="background-color: rgb(253, 254, 255);">
+                    <img src="twitter-brands.svg" width="20" height="20" style="background-color: rgb(253, 254, 255);">
+                </p>
+            </div>
+            <div>
+                <div class="quick">
+                    <h2 class="pot">Quick Links
+                        
+                    </h2>
+                    <p>
+                    <ul class="abt">
+                        <li>About</li>
+                        <li>Products</li>
+                        <li>Contact Us
+                        </li>
+                        <li>Book Now</li>
+                    </ul>
+                    </p>
+                </div>
+            </div>
+            <div>
+                <h2> PRODUCTS
+                    
+                </h2>
+                <ul>
+                    <li>MOBILE PHONES</li>
+                    <li>LAPTOPS& TAB</li>
+                    <li>TV</li>
+                    <li>MOBILE CHARGER& POWER BANK</li>
+                    <li>AIRPODS</li>
+                </ul>
+
+            </div>
+            <div>
+                <h2>CONTACT US
+                    
+                </h2>
+                <p><img src="phone-solid.svg" height="10" width="10">+91 8479038749</p>
+                <p><img src="envelope-solid.svg" height="10" width="10">mj@gmail.com</p>
+                <p><img src="twitter-brands.svg" style="background-color: aliceblue;" height="10"
+                        width="10">mjgagets_07_</p>
+            </div>
+        </div>
+
+        <div class="color">
+            © 2025 MJ GAGETS. All rights reserved.
+
+        </div>
+
+
+    </footer>
+</body>
+
+</html>
